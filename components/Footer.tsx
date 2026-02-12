@@ -32,6 +32,12 @@ export default function Footer() {
                   Authors
                 </Link>
               </li>
+              {/* Changed: Added Contact link to footer navigation */}
+              <li>
+                <Link href="/contact" className="text-sm text-ink-500 hover:text-accent transition-colors">
+                  Contact
+                </Link>
+              </li>
             </ul>
           </div>
 
